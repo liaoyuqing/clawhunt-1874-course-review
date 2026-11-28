@@ -1,0 +1,58 @@
+============================= test session starts =============================
+platform win32 -- Python 3.11.9, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\Administrator\.venvs\hf-bgm\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: E:\AI接单\Clawhunt\delivery\work\1874\repo
+configfile: pytest.ini
+testpaths: tests
+plugins: cov-7.1.0, anyio-4.15.1, hydra-core-1.3.2, typeguard-4.5.2
+collecting ... collected 47 items
+
+tests/test_acad_course_review.py::test_rating_overall_out_of_range_rejected[0-below] PASSED [  2%]
+tests/test_acad_course_review.py::test_rating_overall_out_of_range_rejected[6-above] PASSED [  4%]
+tests/test_acad_course_review.py::test_rating_overall_boundaries_accepted[1] PASSED [  6%]
+tests/test_acad_course_review.py::test_rating_overall_boundaries_accepted[3] PASSED [  8%]
+tests/test_acad_course_review.py::test_rating_overall_boundaries_accepted[5] PASSED [ 10%]
+tests/test_acad_course_review.py::test_sub_scores_out_of_range_rejected[rating_content-0] PASSED [ 12%]
+tests/test_acad_course_review.py::test_sub_scores_out_of_range_rejected[rating_content-6] PASSED [ 14%]
+tests/test_acad_course_review.py::test_sub_scores_out_of_range_rejected[rating_instructor-0] PASSED [ 17%]
+tests/test_acad_course_review.py::test_sub_scores_out_of_range_rejected[rating_instructor-6] PASSED [ 19%]
+tests/test_acad_course_review.py::test_sub_scores_out_of_range_rejected[rating_organization-0] PASSED [ 21%]
+tests/test_acad_course_review.py::test_sub_scores_out_of_range_rejected[rating_organization-6] PASSED [ 23%]
+tests/test_acad_course_review.py::test_sub_scores_may_be_null PASSED     [ 25%]
+tests/test_acad_course_review.py::test_rating_overall_cannot_be_null PASSED [ 27%]
+tests/test_acad_course_review.py::test_second_review_same_enrollment_rejected PASSED [ 29%]
+tests/test_acad_course_review.py::test_same_enrollment_after_soft_delete_still_rejected PASSED [ 31%]
+tests/test_acad_course_review.py::test_different_enrollment_same_course_accepted PASSED [ 34%]
+tests/test_acad_course_review.py::test_concurrent_inserts_one_wins PASSED [ 36%]
+tests/test_acad_course_review.py::test_required_columns_reject_null[course_id] PASSED [ 38%]
+tests/test_acad_course_review.py::test_required_columns_reject_null[contact_id] PASSED [ 40%]
+tests/test_acad_course_review.py::test_required_columns_reject_null[enrollment_id] PASSED [ 42%]
+tests/test_acad_course_review.py::test_required_columns_reject_null[org_id] PASSED [ 44%]
+tests/test_acad_course_review.py::test_required_columns_reject_null[site_id] PASSED [ 46%]
+tests/test_acad_course_review.py::test_status_vocabulary_accepted[visible] PASSED [ 48%]
+tests/test_acad_course_review.py::test_status_vocabulary_accepted[hidden] PASSED [ 51%]
+tests/test_acad_course_review.py::test_status_vocabulary_accepted[pending] PASSED [ 53%]
+tests/test_acad_course_review.py::test_status_outside_vocabulary_rejected[archived] PASSED [ 55%]
+tests/test_acad_course_review.py::test_status_outside_vocabulary_rejected[VISIBLE] PASSED [ 57%]
+tests/test_acad_course_review.py::test_status_outside_vocabulary_rejected[withdrawn] PASSED [ 59%]
+tests/test_acad_course_review.py::test_defaults_applied_when_omitted PASSED [ 61%]
+tests/test_acad_course_review.py::test_tags_up_to_five_accepted PASSED   [ 63%]
+tests/test_acad_course_review.py::test_six_tags_rejected PASSED          [ 65%]
+tests/test_acad_course_review.py::test_tags_null_accepted PASSED         [ 68%]
+tests/test_acad_course_review.py::test_tags_object_rejected PASSED       [ 70%]
+tests/test_acad_course_review.py::test_comment_at_limit_accepted PASSED  [ 72%]
+tests/test_acad_course_review.py::test_comment_over_limit_rejected PASSED [ 74%]
+tests/test_acad_course_review.py::test_soft_delete_keeps_the_row PASSED  [ 76%]
+tests/test_acad_course_review.py::test_staff_reply_fields_round_trip PASSED [ 78%]
+tests/test_acad_course_review.py::test_updated_at_advances_on_update PASSED [ 80%]
+tests/test_acad_course_review.py::test_primary_key_generated_by_database PASSED [ 82%]
+tests/test_acad_course_review.py::test_required_index_exists[uq_review_enrollment] PASSED [ 85%]
+tests/test_acad_course_review.py::test_required_index_exists[ix_review_course_status] PASSED [ 87%]
+tests/test_acad_course_review.py::test_required_index_exists[ix_review_session] PASSED [ 89%]
+tests/test_acad_course_review.py::test_enrollment_index_is_unique PASSED [ 91%]
+tests/test_acad_course_review.py::test_course_status_index_covers_both_columns PASSED [ 93%]
+tests/test_acad_course_review.py::test_total_index_count PASSED          [ 95%]
+tests/test_acad_course_review.py::test_soft_delete_column_present PASSED [ 97%]
+tests/test_migration_roundtrip.py::test_downgrade_removes_table_and_indexes PASSED [100%]
+
+============================= 47 passed in 11.53s =============================

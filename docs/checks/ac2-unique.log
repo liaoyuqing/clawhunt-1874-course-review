@@ -1,0 +1,5 @@
+# AC2 - one review per enrollment
+# attempt | outcome | sqlstate | constraint
+enrollment=63428cdd-f64b-4980-8f55-c47b9a406b88 first | accepted | - | -
+enrollment=63428cdd-f64b-4980-8f55-c47b9a406b88 second | rejected | 23505 | uq_review_enrollment
+enrollment=e85d924c-bb57-4f9c-967c-090dfbec78c2 first | accepted | - | -

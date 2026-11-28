@@ -1,0 +1,14 @@
+# AC1 - rating_overall range, both directions
+# attempt | outcome | sqlstate | constraint
+rating_overall=0 | rejected | 23514 | ck_acad_course_review_rating_overall_range
+rating_overall=1 | accepted | - | -
+rating_overall=3 | accepted | - | -
+rating_overall=5 | accepted | - | -
+rating_overall=6 | rejected | 23514 | ck_acad_course_review_rating_overall_range
+rating_content=0 | rejected | 23514 | ck_acad_course_review_rating_content_range
+rating_content=6 | rejected | 23514 | ck_acad_course_review_rating_content_range
+rating_instructor=0 | rejected | 23514 | ck_acad_course_review_rating_instructor_range
+rating_instructor=6 | rejected | 23514 | ck_acad_course_review_rating_instructor_range
+rating_organization=0 | rejected | 23514 | ck_acad_course_review_rating_organization_range
+rating_organization=6 | rejected | 23514 | ck_acad_course_review_rating_organization_range
+sub_scores=NULL | accepted | - | -

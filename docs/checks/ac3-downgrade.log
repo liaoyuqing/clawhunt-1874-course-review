@@ -1,0 +1,8 @@
+# AC3 - downgrade removes the table and every index
+database=review_evidence_03178a88
+after upgrade: tables=['acad_course_review', 'alembic_version'] indexes=['ix_acad_course_review_contact_id', 'ix_acad_course_review_org_id', 'ix_acad_course_review_site_id', 'ix_review_course_status', 'ix_review_session', 'pk_acad_course_review', 'uq_review_enrollment']
+after downgrade: tables=['alembic_version'] indexes=[]
+information_schema.columns for acad_course_review after downgrade: 0
+schema-before.sql: 130 lines, exit=0
+schema-after.sql: 43 lines, exit=0
+after re-upgrade: tables=['acad_course_review', 'alembic_version'] indexes=['ix_acad_course_review_contact_id', 'ix_acad_course_review_org_id', 'ix_acad_course_review_site_id', 'ix_review_course_status', 'ix_review_session', 'pk_acad_course_review', 'uq_review_enrollment']
